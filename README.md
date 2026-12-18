@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="assets/hero.svg" alt="Pixel-art night desk hero for Mohammad Mujtaba Yasin showing the YASIN sign, warm desk lamp, laptop with code, steaming chai cup, phone displaying an NFC menu, and a potted plant." width="100%" />
+  <img src="assets/hero.svg" alt="Pixel-art night desk hero introducing MUJTABA in a cream vintage serif over a starry city window, with a warm desk lamp, a laptop showing code, an NFC phone menu, steaming chai, and a potted plant." width="100%" />
 </p>
 
 <p align="center">
-  <a href="#projects">Projects</a> ·
-  <a href="#building-next">Building next</a> ·
-  <a href="#a-year-of-commits">Commits</a> ·
-  <a href="#play">Play</a> ·
-  <a href="https://www.linkedin.com/in/mohammad-mujtaba-yasin-sh1947/">LinkedIn</a>
+  <a href="#projects"><b>PROJECTS</b></a> &nbsp;·&nbsp;
+  <a href="#building-next"><b>BUILDING NEXT</b></a> &nbsp;·&nbsp;
+  <a href="#a-year-of-commits"><b>COMMITS</b></a> &nbsp;·&nbsp;
+  <a href="#play"><b>PLAY</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/mohammad-mujtaba-yasin-sh1947/"><b>LINKEDIN</b></a>
 </p>
 
 <p align="center">
@@ -17,43 +17,20 @@
   Open to learning-focused internships in AI-powered document processing, data pipelines, and useful web tools.
 </p>
 
----
+<br />
 
-## Projects
+<a name="projects"></a>
+<p align="center">
+  <img src="assets/projects.svg" alt="Projects: selected work." width="100%" />
+</p>
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/mohammad-mujtaba-yasin/free-rag-document-chat">
-        <img src="assets/project-free-rag-document-chat.svg" alt="Free RAG Document Chat — Full-Stack: upload .pdf or .docx files and ask context-grounded questions with citations." width="100%" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/mohammad-mujtaba-yasin/gesturefx-live">
-        <img src="assets/project-gesturefx-live.svg" alt="GestureFX Live — Demo: browser camera demo with MediaPipe hand-gesture Canvas filters processed locally." width="100%" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/mohammad-mujtaba-yasin/fittgame-app">
-        <img src="assets/project-fittgame-app.svg" alt="FitGame and PosePlay — PWA / Demo: local-first fitness PWA with trackers and PosePlay exercise games." width="100%" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/mohammad-mujtaba-yasin/amp-gen-material-passport">
-        <img src="assets/project-amp-gen-material-passport.svg" alt="Material Passport Engine — Prototype: Python BoQ extraction pipeline with embodied carbon estimates and Streamlit viewer." width="100%" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <a href="https://github.com/mohammad-mujtaba-yasin/CafeteriaFoodOrderSystem">
-        <img src="assets/project-cafeteria-food-order-system.svg" alt="Cafeteria Order System — Full-Stack: Java Spring Boot and MySQL cafeteria ordering and live billing app." width="50%" />
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+<a href="https://github.com/mohammad-mujtaba-yasin/free-rag-document-chat"><img src="assets/project-free-rag-document-chat.svg" alt="Free RAG Document Chat — Full-Stack: upload .pdf or .docx files and ask context-grounded questions with citations." width="100%" /></a>
+<a href="https://github.com/mohammad-mujtaba-yasin/gesturefx-live"><img src="assets/project-gesturefx-live.svg" alt="GestureFX Live — Demo: browser camera demo with MediaPipe hand-gesture Canvas filters processed locally." width="100%" /></a>
+<a href="https://github.com/mohammad-mujtaba-yasin/fittgame-app"><img src="assets/project-fittgame-app.svg" alt="FitGame and PosePlay — PWA / Demo: local-first fitness PWA with trackers and PosePlay exercise games." width="100%" /></a>
+<a href="https://github.com/mohammad-mujtaba-yasin/amp-gen-material-passport"><img src="assets/project-amp-gen-material-passport.svg" alt="Material Passport Engine — Prototype: Python BoQ extraction pipeline with embodied carbon estimates and Streamlit viewer." width="100%" /></a>
+<a href="https://github.com/mohammad-mujtaba-yasin/CafeteriaFoodOrderSystem"><img src="assets/project-cafeteria-food-order-system.svg" alt="Cafeteria Order System — Full-Stack: Java Spring Boot and MySQL cafeteria ordering and live billing app." width="100%" /></a>
+</p>
 
 <details>
 <summary><strong>Technical details</strong></summary>
@@ -69,9 +46,9 @@
 
 </details>
 
----
+<br />
 
-## Building next
+<a name="building-next"></a>
 
 <p align="center">
   <img src="assets/roadmap.svg" alt="Building next roadmap sorted by thumbs-up reactions from open GitHub Issues labelled roadmap." width="100%" />
@@ -82,9 +59,9 @@
   <a href="https://github.com/mohammad-mujtaba-yasin/mohammad-mujtaba-yasin/issues?q=is%3Aopen+is%3Aissue+label%3Aroadmap">Vote with 👍 on open roadmap issues</a>
 </p>
 
----
+<br />
 
-## A year of commits
+<a name="a-year-of-commits"></a>
 
 <p align="center">
   <img src="assets/contributions.svg" alt="A year of GitHub contributions for mohammad-mujtaba-yasin shown as a weekly helix arc where greener rungs represent busier weeks." width="100%" />
@@ -92,9 +69,9 @@
 
 <sub>Updated automatically each night from the public contributions calendar. The desk lamp glow and potted plant in the hero subtly reflect recent activity.</sub>
 
----
+<br />
 
-## Play
+<a name="play"></a>
 
 <p align="center">
   <img src="assets/game.svg" alt="CHAI CODE SHIP issue game board showing the active move to beat, latest result, and win tallies." width="100%" />
@@ -108,7 +85,7 @@ Rules are simple: **CHAI** beats **CODE**, **CODE** beats **SHIP**, **SHIP** bea
 
 <sub>Opening a game issue triggers a bot that validates your move, updates the board, posts the round result, and closes the issue.</sub>
 
----
+<br />
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mohammad-mujtaba-yasin-sh1947/">
