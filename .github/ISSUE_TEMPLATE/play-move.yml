@@ -1,0 +1,21 @@
+name: "Play: CHAI / CODE / SHIP"
+description: Challenge the previous visitor move on the profile desk game.
+title: "Play: "
+labels: ["play-game"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Pick one move: **CHAI** beats **CODE**, **CODE** beats **SHIP**, **SHIP** beats **CHAI**.
+        A bot validates your move, posts the round result, updates the README board, and closes this issue.
+  - type: dropdown
+    id: move
+    attributes:
+      label: Your move
+      description: Choose exactly one move for this round.
+      options:
+        - CHAI
+        - CODE
+        - SHIP
+    validations:
+      required: true

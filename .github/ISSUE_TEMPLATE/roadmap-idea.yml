@@ -1,0 +1,36 @@
+name: "Roadmap idea"
+description: Suggest something to build or learn next. Open roadmap issues are sorted by 👍 reactions.
+title: "[Roadmap] "
+labels: ["roadmap"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Suggest a small project, experiment, or improvement. Give existing roadmap issues a 👍 to help prioritize them.
+  - type: input
+    id: summary
+    attributes:
+      label: Short summary
+      description: One crisp line describing what to build or explore next.
+      placeholder: "e.g., Minimal FastAPI service for PDF text chunking"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - AI / ML
+        - Backend
+        - Full-Stack
+        - Computer Vision
+        - Data
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Why it is useful
+      description: Optional short note or reference link.
+    validations:
+      required: false

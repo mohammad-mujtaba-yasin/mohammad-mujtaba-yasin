@@ -1,0 +1,19 @@
+# Local secrets and personal data exports (never commit)
+Complete_LinkedInDataExport_*
+*.zip
+.env
+.env.*
+*.pem
+*.key
+
+# Python / OS / Editor junk
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+*.tmp
+contrib_tmp.html
+node_modules/

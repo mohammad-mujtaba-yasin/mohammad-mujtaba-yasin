@@ -1,0 +1,34 @@
+{
+  "source": "fallback",
+  "updated_at": "2026-12-19",
+  "items": [
+    {
+      "title": "Document extraction & RAG evaluation notes",
+      "category": "AI / ML",
+      "votes": 0,
+      "status": "Exploring",
+      "url": "https://github.com/mohammad-mujtaba-yasin/mohammad-mujtaba-yasin/issues/new?template=roadmap-idea.yml"
+    },
+    {
+      "title": "FastAPI wrapper for BoQ parsing pipeline",
+      "category": "Backend",
+      "votes": 0,
+      "status": "Planned",
+      "url": "https://github.com/mohammad-mujtaba-yasin/mohammad-mujtaba-yasin/issues/new?template=roadmap-idea.yml"
+    },
+    {
+      "title": "PosePlay exercise calibration improvements",
+      "category": "Computer Vision",
+      "votes": 0,
+      "status": "Planned",
+      "url": "https://github.com/mohammad-mujtaba-yasin/mohammad-mujtaba-yasin/issues/new?template=roadmap-idea.yml"
+    },
+    {
+      "title": "Clean NLP data preprocessing notebooks",
+      "category": "Data",
+      "votes": 0,
+      "status": "Exploring",
+      "url": "https://github.com/mohammad-mujtaba-yasin/mohammad-mujtaba-yasin/issues/new?template=roadmap-idea.yml"
+    }
+  ]
+}

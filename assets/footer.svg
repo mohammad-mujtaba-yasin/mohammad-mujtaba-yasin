@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 96" width="960" height="96" role="img" aria-label="Connect with Mohammad Mujtaba Yasin on LinkedIn.">
+  <defs>
+    <radialGradient id="footGlow" cx="8%" cy="50%" r="28%">
+      <stop offset="0%" stop-color="#D8A15E" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#D8A15E" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="960" height="96" rx="14" fill="#1B1512"/>
+  <rect width="960" height="96" rx="14" fill="url(#footGlow)"/>
+  <rect x="0.75" y="0.75" width="958.5" height="94.5" rx="13.5" fill="none" stroke="#3E3028" stroke-width="1.5"/>
+
+  <g shape-rendering="crispEdges">
+    <rect x="28" y="32" width="32" height="32" rx="6" fill="#231B17" stroke="#5B4434" stroke-width="1.2"/>
+    <rect x="37" y="46" width="4" height="10" fill="#F4EBDD"/>
+    <rect x="37" y="39" width="4" height="4" fill="#E699A8"/>
+    <rect x="44" y="46" width="4" height="10" fill="#F4EBDD"/>
+    <rect x="48" y="46" width="5" height="4" fill="#F4EBDD"/>
+    <rect x="51" y="50" width="4" height="6" fill="#F4EBDD"/>
+  </g>
+
+  <text x="76" y="44" fill="#F4EBDD" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Connect on LinkedIn</text>
+  <text x="76" y="64" fill="#C7B8A5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Mohammad Mujtaba Yasin · B.Tech CSE · Aurangabad, Maharashtra, India</text>
+
+  <rect x="772" y="30" width="160" height="36" rx="8" fill="#231B17" stroke="#D8A15E" stroke-width="1.2"/>
+  <text x="852" y="52" text-anchor="middle" fill="#EAB875" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">say hello →</text>
+</svg>

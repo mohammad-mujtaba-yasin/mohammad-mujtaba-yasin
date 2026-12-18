@@ -1,0 +1,52 @@
+[
+  {
+    "slug": "free-rag-document-chat",
+    "index": "01",
+    "title": "Free RAG Document Chat",
+    "status": "Full-Stack",
+    "accent": false,
+    "summary": "Upload .pdf or .docx files and ask context-grounded questions with source citations, JWT auth, and an admin view.",
+    "stack": ["Next.js", "TypeScript", "Tailwind CSS", "Vector Search"],
+    "url": "https://github.com/mohammad-mujtaba-yasin/free-rag-document-chat"
+  },
+  {
+    "slug": "gesturefx-live",
+    "index": "02",
+    "title": "GestureFX Live",
+    "status": "Demo",
+    "accent": true,
+    "summary": "Browser camera demo applying live Canvas filters controlled by MediaPipe hand gestures. Video stays local.",
+    "stack": ["React", "TypeScript", "MediaPipe", "Canvas 2D"],
+    "url": "https://github.com/mohammad-mujtaba-yasin/gesturefx-live"
+  },
+  {
+    "slug": "fittgame-app",
+    "index": "03",
+    "title": "FitGame & PosePlay",
+    "status": "PWA / Demo",
+    "accent": false,
+    "summary": "Local-first fitness PWA with trackers, workout planner, and PosePlay games supporting camera or no-camera demo mode.",
+    "stack": ["JavaScript", "HTML/CSS", "Canvas", "PWA"],
+    "url": "https://github.com/mohammad-mujtaba-yasin/fittgame-app"
+  },
+  {
+    "slug": "amp-gen-material-passport",
+    "index": "04",
+    "title": "Material Passport Engine",
+    "status": "Prototype",
+    "accent": false,
+    "summary": "Python extraction pipeline for scanned BoQ documents with embodied carbon estimates and a Streamlit viewer.",
+    "stack": ["Python", "Streamlit", "OCR / Parsing", "JSON"],
+    "url": "https://github.com/mohammad-mujtaba-yasin/amp-gen-material-passport"
+  },
+  {
+    "slug": "cafeteria-food-order-system",
+    "index": "05",
+    "title": "Cafeteria Order System",
+    "status": "Full-Stack",
+    "accent": false,
+    "summary": "Web ordering and live billing app with itemized invoices, JDBC transactions, and MySQL order history.",
+    "stack": ["Java", "Spring Boot", "MySQL", "JavaScript"],
+    "url": "https://github.com/mohammad-mujtaba-yasin/CafeteriaFoodOrderSystem"
+  }
+]

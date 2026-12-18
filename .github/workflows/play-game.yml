@@ -1,0 +1,51 @@
+name: Play CHAI CODE SHIP
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: play-game-turn
+  cancel-in-progress: false
+
+jobs:
+  resolve-move:
+    if: >-
+      contains(github.event.issue.labels.*.name, 'play-game') ||
+      startsWith(github.event.issue.title, 'Play:')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate move and update board
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: python scripts/play_game.py
+
+      - name: Commit updated game state if changed
+        run: |
+          if [ -z "$(git status --porcelain data/game.json assets/game.svg)" ]; then
+            echo "No game state changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/game.json assets/game.svg
+          git commit -m "chore: update game board"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

@@ -1,0 +1,21 @@
+{
+  "rules": {
+    "CHAI": "CODE",
+    "CODE": "SHIP",
+    "SHIP": "CHAI"
+  },
+  "rounds": 0,
+  "current_move": "CHAI",
+  "last_player": "desk-default",
+  "last_challenger": "",
+  "last_challenger_move": "",
+  "last_outcome": "Waiting for the first challenger",
+  "last_issue": 0,
+  "tallies": {
+    "CHAI": 0,
+    "CODE": 0,
+    "SHIP": 0,
+    "DRAW": 0
+  },
+  "history": []
+}
