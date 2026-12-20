@@ -3,14 +3,8 @@
   "total_contributions": 22,
   "active_weeks": 6,
   "activity_stage": 1,
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "weeks": [
-    {
-      "week_start": "2025-12-14",
-      "label": "Dec",
-      "count": 0,
-      "level": 0
-    },
     {
       "week_start": "2025-12-21",
       "label": "Dec",
@@ -322,6 +316,12 @@
       "label": "Dec",
       "count": 3,
       "level": 2
+    },
+    {
+      "week_start": "2026-12-20",
+      "label": "Dec",
+      "count": 0,
+      "level": 0
     }
   ]
 }
